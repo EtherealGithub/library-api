@@ -1,7 +1,7 @@
 ﻿using AutoMapper;
 using library_api.Application.DTOs.Loan;
 using library_api.Application.Interfaces;
-using library_api.Domain.Ports.Out;
+using library_api.Domain.Ports.OutputPorts;
 
 namespace library_api.Application.Services
 {

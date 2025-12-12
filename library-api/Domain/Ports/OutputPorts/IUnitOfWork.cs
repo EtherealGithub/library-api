@@ -1,4 +1,4 @@
-﻿namespace library_api.Domain.Ports.Out
+﻿namespace library_api.Domain.Ports.OutputPorts
 {
     public interface IUnitOfWork : IDisposable
     {
